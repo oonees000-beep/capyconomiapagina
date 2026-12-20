@@ -1,12 +1,10 @@
-// Crea el cobro en Mercado Pago y manda al cliente directo a pagar
 module.exports = async (req, res) => {
-  // Modo prueba 1: si cargás LINK_DE_PRUEBA en Vercel, manda a ese link (no desbloquea descargas)
+  // Modo prueba: si existe LINK_DE_PRUEBA en Vercel, manda a ese link
   if (process.env.LINK_DE_PRUEBA) {
     res.writeHead(302, { Location: process.env.LINK_DE_PRUEBA.trim() });
     res.end();
     return;
   }
-  // Modo prueba 2: si cargás PRECIO en Vercel (ej. 100), cobra ese monto y SÍ desbloquea las descargas
   const precio = Number(process.env.PRECIO) || 29999;
   const host = req.headers['x-forwarded-host'] || req.headers.host;
   const site = 'https://' + host;
