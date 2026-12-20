@@ -6,7 +6,7 @@ module.exports = async (req, res) => {
     headers: { Authorization: 'Bearer ' + process.env.MP_ACCESS_TOKEN }
   });
   const p = await r.json();
-  const ok = p.status === 'approved' && p.external_reference === 'curso-animaciones' && p.transaction_amount >= (Number(process.env.PRECIO) || 29999);
+  const ok = p.status === 'approved' && p.external_reference === 'curso-animaciones' && p.transaction_amount >= (Number(process.env.PRECIO) || 100);
   if (!ok) { res.status(402).json({ error: 'pago no aprobado' }); return; }
   res.setHeader('Cache-Control', 'no-store');
   res.json({ pdf: process.env.URL_PDF, zip: process.env.URL_ZIP });
