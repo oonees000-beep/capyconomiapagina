@@ -1,9 +1,0 @@
-PASOS EN VERCEL
-1. Subí esta carpeta a un repo de GitHub y en Vercel: Add New > Project > importalo. (O con "vercel" desde la terminal.)
-2. En Vercel > Settings > Environment Variables cargá:
-   MP_ACCESS_TOKEN = tu Access Token de PRODUCCIÓN de Mercado Pago (Tus integraciones > Credenciales)
-   SITE_URL        = la dirección de tu sitio, sin barra al final (ej: https://capiteinforma.vercel.app)
-   URL_PDF         = link de descarga del documento del curso
-   URL_ZIP         = link de descarga de los archivos
-3. Redeploy. Probá una compra chica antes de publicar.
-Nunca pegues el token en el chat ni en el código.
