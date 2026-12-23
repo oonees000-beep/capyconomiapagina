@@ -9,5 +9,5 @@ module.exports = async (req, res) => {
   const ok = p.status === 'approved' && p.external_reference === 'curso-animaciones' && p.transaction_amount >= 29999;
   if (!ok) { res.status(402).json({ error: 'pago no aprobado' }); return; }
   res.setHeader('Cache-Control', 'no-store');
-  res.json({ pdf: process.env.URL_PDF, zip: process.env.URL_ZIP });
+  res.json({ drive: process.env.URL_DRIVE });
 };

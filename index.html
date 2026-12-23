@@ -187,9 +187,8 @@ footer{border-top:1px solid var(--line);padding:40px 0 48px;text-align:center}fo
 <section id="gracias"><div class="wrap" style="max-width:640px;text-align:center">
 <h2>¡Gracias por tu compra!</h2>
 <p class="lead" style="margin:0 auto 24px">Acá están tus descargas. Guardá esta dirección para volver a bajarlas.</p>
-<p><a class="btn" href="#" data-dl="pdf">Descargar el documento del curso</a></p>
-<p><a class="btn ghost" href="#" data-dl="zip">Descargar los archivos</a></p>
-<p class="small">¿No se abre alguna descarga? <a href="#" data-wa>Escribime por WhatsApp</a>.</p>
+<p><a class="btn" href="#" data-dl="drive">Descargar archivos</a></p>
+<p class="small">¿No se abre la descarga? <a href="#" data-wa>Escribime por WhatsApp</a>.</p>
 </div></section>
 </main>
 <footer><div class="wrap">
@@ -198,7 +197,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 48px;text-align:center}fo
 <p class="small">Producto digital de descarga inmediata.</p>
 </div></footer>
 <script>
-var CONFIG={pay:"/api/pagar",pdf:"",zip:"",wa:"5493525441196"};
+var CONFIG={pay:"/api/pagar",drive:"",wa:"5493525441196"};
 function wa(t){window.open("https://wa.me/"+CONFIG.wa+"?text="+encodeURIComponent(t),"_blank")}
 document.querySelectorAll("[data-buy]").forEach(function(a){a.addEventListener("click",function(e){if(a.getAttribute("href")==="#comprar")return;e.preventDefault();if(CONFIG.pay){location.href=CONFIG.pay}else{wa("Hola, quiero comprar el curso de animaciones con IA")}})});
 document.querySelectorAll("[data-wa]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();wa("Tengo una consulta y/o necesito ayuda para realizar la compra")})});
@@ -209,7 +208,7 @@ var cur=null;
 document.querySelectorAll(".vbox").forEach(function(b){var v=b.querySelector("video");b.addEventListener("click",function(){if(cur&&cur!==v){cur.pause()}if(v.paused){v.play();cur=v}else{v.pause()}});v.addEventListener("play",function(){b.classList.add("on")});v.addEventListener("pause",function(){b.classList.remove("on")});v.addEventListener("ended",function(){b.classList.remove("on");v.currentTime=0})});
 function route(){var q=new URLSearchParams(location.search),id=q.get("payment_id");document.body.classList.toggle("thanks",location.hash==="#gracias"||!!id)}
 (function(){var q=new URLSearchParams(location.search),id=q.get("payment_id"),st=q.get("status")||q.get("collection_status");if(!id)return;var t=document.querySelector("#gracias .lead");if(st&&st!=="approved"){document.querySelector("#gracias h2").textContent="Tu pago todavía no está acreditado";t.textContent="Cuando se acredite, volvé a abrir esta página. Si ya pagaste, escribime por WhatsApp con tu comprobante.";return}
-t.textContent="Verificando tu pago…";fetch("/api/descarga?payment_id="+encodeURIComponent(id)).then(function(r){return r.json()}).then(function(d){if(d.pdf){CONFIG.pdf=d.pdf;CONFIG.zip=d.zip;t.textContent="Acá están tus descargas. Guardá esta dirección para volver a bajarlas."}else{t.textContent="No pudimos verificar el pago. Escribime por WhatsApp con tu comprobante."}}).catch(function(){t.textContent="No pudimos verificar el pago. Escribime por WhatsApp con tu comprobante."})})();
+t.textContent="Verificando tu pago…";fetch("/api/descarga?payment_id="+encodeURIComponent(id)).then(function(r){return r.json()}).then(function(d){if(d.drive){CONFIG.drive=d.drive;t.textContent="Acá están tus descargas. Guardá esta dirección para volver a bajarlas."}else{t.textContent="No pudimos verificar el pago. Escribime por WhatsApp con tu comprobante."}}).catch(function(){t.textContent="No pudimos verificar el pago. Escribime por WhatsApp con tu comprobante."})})();
 addEventListener("hashchange",route);route();
 </script>
 <script>
