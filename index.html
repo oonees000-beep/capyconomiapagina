@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capi te informa: curso de animaciones con IA</title>
+<meta name="description" content="Curso para hacer videos animados con IA: documento completo y archivos, con descarga inmediata.">
+<link rel="icon" href="media/capi-avatar.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#141a33;--mut:#6b7088;--line:#e6e4dd;--acc:#0e7c6b;--acc2:#0a6356;--pale:#6fe0c4;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700;letter-spacing:-.025em}
+h2{font-size:clamp(30px,5vw,46px);margin-bottom:14px}h3{letter-spacing:-.01em}
+p{margin:0 0 14px}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.btn{display:inline-block;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;padding:15px 28px;border-radius:999px;border:0;font:700 17px Inter,system-ui,sans-serif;cursor:pointer}
+.btn:hover{background:var(--acc2)}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}.btn.ghost:hover{border-color:var(--acc)}
+header{position:sticky;top:0;z-index:20;padding:12px 12px 0}
+nav{width:max-content;max-width:100%;margin:0 auto;display:flex;align-items:center;gap:34px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;padding:10px 10px 10px 24px;box-shadow:0 6px 22px rgba(20,26,51,.07)}
+nav a{text-decoration:none;color:var(--mut);font-size:16px;white-space:nowrap}
+nav .brand{color:var(--ink);font-weight:700;font-size:19px}.brand i{font-style:normal;color:var(--acc)}
+nav .btn{color:#fff;padding:11px 22px;font-size:15px}
+.hero{padding:44px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px 8px 9px;font-size:15px;font-weight:500;box-shadow:0 8px 24px rgba(20,26,51,.06)}
+.badge b{width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,68px);letter-spacing:-.035em;margin:28px 0 22px}
+.sub{font-size:20px;color:var(--mut);max-width:30em}
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:6px 0}
+.price s{color:var(--mut);font-size:20px}.price b{font-size:44px;letter-spacing:-.03em;color:var(--ink)}
+.small{font-size:14px;color:var(--mut)}
+.stage{position:relative;height:680px}
+.cols{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.col{display:flex;flex-direction:column;gap:14px}.c1{margin-top:10px}.c2{margin-top:-190px}.c3{margin-top:30px}
+.tile{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;display:block;background:#dedbd2}
+.phone{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:288px;padding:10px;background:var(--ink);border-radius:44px;box-shadow:0 0 0 9px rgba(255,255,255,.85),0 30px 60px rgba(20,26,51,.35)}
+.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:34px;display:block}
+.sound{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);white-space:nowrap;background:var(--card);color:var(--ink);border:0;border-radius:999px;padding:10px 20px;font:600 15px Inter,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.pill{position:absolute;top:58px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:999px;padding:9px 20px;font-weight:600;white-space:nowrap;font-size:15px}.pill i{font-style:normal;color:var(--pale)}
+.bubble{position:absolute;left:-6px;bottom:44px;text-align:left}
+.bubble div{background:var(--card);border-radius:18px;padding:10px 18px;box-shadow:0 10px 30px rgba(20,26,51,.18);font-size:14px;color:var(--mut);line-height:1.35}.bubble div b{display:block;color:var(--ink);font-size:17px}
+.bubble img{width:112px;height:112px;border-radius:50%;display:block;margin:10px 0 0 18px;border:5px solid #fff;box-shadow:0 10px 24px rgba(20,26,51,.25)}
+.stats{padding:0}.stats .wrap{display:flex;gap:16px 56px;justify-content:center;flex-wrap:wrap;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;max-width:1000px}
+.stats b{display:block;font-size:32px;letter-spacing:-.02em}.stats span{color:var(--mut);font-size:15px}
+.lead{color:var(--mut);max-width:42em;font-size:19px}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 0 20px;margin-top:20px;scrollbar-color:#cfccc2 transparent}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 18px;margin-top:28px}
+.vid{margin:0;scroll-snap-align:start}.rail .vid{flex:0 0 220px}
+.vbox{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#dedbd2;cursor:pointer;box-shadow:0 10px 26px rgba(20,26,51,.1)}
+.vbox video{width:100%;height:100%;object-fit:cover;display:block}
+.pl{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:14px;pointer-events:none;padding-left:3px}
+.on .pl{opacity:0}
+figcaption{margin-top:11px;font-weight:600;font-size:15px;line-height:1.3}figcaption span{display:block;font-weight:400;color:var(--mut);font-size:14px}
+.who .wrap{display:grid;grid-template-columns:.6fr 1.4fr;gap:36px;align-items:center;background:var(--ink);color:#fff;border-radius:32px;padding:44px;max-width:1136px}
+.who img{width:100%;max-width:230px;border-radius:50%;margin:0 auto;display:block}.who p{color:#c7cadb}
+.grid3,.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 10px 30px rgba(20,26,51,.05)}
+.card h3{font-size:22px;margin-bottom:8px}.card p{color:var(--mut);margin:0}
+.steps{counter-reset:s;display:grid;gap:18px;margin-top:28px}
+.step{display:grid;grid-template-columns:48px 1fr;gap:16px}
+.step::before{counter-increment:s;content:counter(s);width:48px;height:48px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:700;font-size:20px}
+.step p{color:var(--mut);margin:0}
+.buybox{max-width:580px;margin:0 auto;background:var(--card);border:2px solid var(--acc);border-radius:32px;padding:38px;text-align:center;box-shadow:0 24px 60px rgba(14,124,107,.14)}
+.buybox ul{list-style:none;padding:0;margin:20px 0;text-align:left}
+.buybox li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--line)}.buybox li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
+.pay{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:16px 0}.pay span{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:14px;color:var(--mut)}
+.reels .card{text-align:center;display:flex;flex-direction:column;gap:10px}.reels .card.top{border:2px solid var(--acc)}
+.reels b{font-size:36px;letter-spacing:-.03em}.reels .acts{margin-top:auto;display:flex;flex-direction:column;gap:8px}.reels .btn{padding:12px 18px;font-size:15px}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{font-weight:600;cursor:pointer;font-size:18px}details p{color:var(--mut);margin:10px 0 0}
+.rec{margin-top:10px;border:0;padding:0;color:var(--mut)}.rec summary{font-weight:500;font-size:15px;text-decoration:underline}.rec .row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.rec input{flex:1;min-width:190px;padding:12px 16px;border:1px solid var(--line);border-radius:999px;font:inherit;background:var(--card)}.rec .btn{padding:12px 20px;font-size:15px}.rec .msg{display:block;margin-top:8px;color:#b3261e;font-size:14px}.rec .small{display:block;margin-top:8px}
+footer{border-top:1px solid var(--line);padding:40px 0 48px;text-align:center}footer .row{display:flex;gap:10px 24px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+#gracias{display:none}.thanks main>section:not(#gracias),.thanks .stats,.thanks .hero{display:none}.thanks #gracias{display:block}
+@media(max-width:940px){.hero .wrap,.who .wrap{grid-template-columns:1fr}.grid{grid-template-columns:repeat(3,1fr)}nav .lk{display:none}nav{gap:18px}.stage{max-width:560px;width:100%;margin:0 auto}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}.grid3,.reels{grid-template-columns:1fr}section{padding:50px 0}nav{padding-left:18px}nav .brand{font-size:16px}nav .btn{padding:10px 14px;font-size:14px}.stage{height:560px}.phone{width:238px;bottom:14px}.c2{margin-top:-120px}.pill{top:4px}.bubble{left:-4px;bottom:20px}.bubble>div{display:none}.bubble img{width:78px;height:78px;margin:0}.buybox{padding:26px 20px}.who .wrap{margin:0 12px;padding:32px 22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body>
+<header><nav aria-label="Principal">
+<a class="brand" href="#top">Capi te <i>informa</i></a>
+<a class="lk" href="#ejemplos">Estilos</a><a class="lk" href="#incluye">Qué incluye</a><a class="lk" href="#preguntas">Preguntas</a>
+<a class="btn" href="#" data-buy>Comprar · $29.999</a>
+</nav></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<span class="badge"><b>↓</b>Descarga inmediata</span>
+<h1>Hacé videos animados con IA, con cualquier tipo de estilo.</h1>
+<p class="sub">Un curso con el documento completo y los archivos para que armes tus propias animaciones y las subas a Instagram, TikTok o YouTube.</p>
+<div class="price"><s>$35.000</s><b>$29.999</b></div>
+<p class="small">Pago único en pesos. Mercado Pago o tarjeta. Descarga al instante.</p>
+<p style="margin-top:22px"><a class="btn" href="#" data-buy>Comprar ahora</a> <a class="btn ghost" href="#ejemplos">Ver ejemplos</a></p>
+<details class="rec"><summary>¿Ya pagaste y no se abrió la descarga? Recuperala acá</summary><div class="row"><input inputmode="numeric" autocomplete="off" placeholder="Número de operación de Mercado Pago" aria-label="Número de operación"><button class="btn" type="button" data-rec>Ir a mi descarga</button></div><span class="msg" hidden></span><span class="small">Lo encontrás en el comprobante de Mercado Pago o en el mail de confirmación.</span></details>
+</div>
+<div class="stage">
+<div class="cols" aria-hidden="true"><div class="col c1"><video class="tile" muted loop playsinline preload="none" poster="media/vengadores.jpg" src="media/vengadores.mp4"></video><video class="tile" muted loop playsinline preload="none" poster="media/mesa.jpg" src="media/mesa.mp4"></video></div><div class="col c2"><video class="tile" muted loop playsinline preload="none" poster="media/casa.jpg" src="media/casa.mp4"></video><video class="tile" muted loop playsinline preload="none" poster="media/porcentaje.jpg" src="media/porcentaje.mp4"></video></div><div class="col c3"><video class="tile" muted loop playsinline preload="none" poster="media/verduleria.jpg" src="media/verduleria.mp4"></video><video class="tile" muted loop playsinline preload="none" poster="media/novio.jpg" src="media/novio.mp4"></video></div></div>
+<span class="pill"><i>Muchos estilos</i> para probar</span>
+<div class="phone"><video id="demo" muted playsinline preload="none" poster="media/verduleria.jpg" src="media/verduleria.mp4" aria-label="Videos de ejemplo"></video><button class="sound" id="sound" type="button">🔇 Activar sonido</button></div>
+<div class="bubble"><div>Mirá, este es<b>Capi, en @capyconomia</b></div><img src="media/capi-avatar.jpg" alt="Capi, el capibara de traje"></div>
+</div>
+</div></section>
+<div class="stats"><div class="wrap">
+<div><b>9.467</b><span>seguidores en Instagram</span></div>
+<div><b>+1,5 M</b><span>vistas en los últimos 30 días</span></div>
+<div><b>@capyconomia</b><span>economía explicada con animación</span></div>
+</div></div>
+<section id="ejemplos"><div class="wrap">
+<h2>Mirá lo que se puede hacer</h2>
+<p class="lead">Distintos estilos de animación con IA. Tocá uno para verlo con sonido (son los primeros 15 segundos).</p>
+<div class="grid">
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir La pantalla táctil"><video preload="none" playsinline poster="media/pantalla-tactil.jpg" src="media/pantalla-tactil.mp4"></video><span class="pl">▶</span></div><figcaption>La pantalla táctil<span>Cómo funciona por dentro</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Del campo a la verdulería"><video preload="none" playsinline poster="media/verduleria.jpg" src="media/verduleria.mp4"></video><span class="pl">▶</span></div><figcaption>Del campo a la verdulería<span>Economía en 3D</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Teorías de película"><video preload="none" playsinline poster="media/vengadores.jpg" src="media/vengadores.mp4"></video><span class="pl">▶</span></div><figcaption>Teorías de película<span>Personajes en 2D</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir De risita con el teléfono"><video preload="none" playsinline poster="media/novio.jpg" src="media/novio.mp4"></video><span class="pl">▶</span></div><figcaption>De risita con el teléfono<span>Humor con muñecos 3D</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Carrera de autos"><video preload="none" playsinline poster="media/carrera.jpg" src="media/carrera.mp4"></video><span class="pl">▶</span></div><figcaption>Carrera de autos<span>Comparación con fichas</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir ¿Y si atravesaras la mesa?"><video preload="none" playsinline poster="media/mesa.jpg" src="media/mesa.mp4"></video><span class="pl">▶</span></div><figcaption>¿Y si atravesaras la mesa?<span>Ciencia en dibujitos</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Porcentajes sin calculadora"><video preload="none" playsinline poster="media/porcentaje.jpg" src="media/porcentaje.mp4"></video><span class="pl">▶</span></div><figcaption>Porcentajes sin calculadora<span>Truco de matemática</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Cómo se construye una casa"><video preload="none" playsinline poster="media/casa.jpg" src="media/casa.mp4"></video><span class="pl">▶</span></div><figcaption>Cómo se construye una casa<span>Paso a paso en 3D</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Un edificio por dentro"><video preload="none" playsinline poster="media/edificio.jpg" src="media/edificio.mp4"></video><span class="pl">▶</span></div><figcaption>Un edificio por dentro<span>Maqueta 3D</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Ballenas y orcas"><video preload="none" playsinline poster="media/ballenas.jpg" src="media/ballenas.mp4"></video><span class="pl">▶</span></div><figcaption>Ballenas y orcas<span>Fondo del mar</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Historia de pueblo"><video preload="none" playsinline poster="media/roblox.jpg" src="media/roblox.mp4"></video><span class="pl">▶</span></div><figcaption>Historia de pueblo<span>Estilo videojuego</span></figcaption></figure>
+</div>
+<h2 style="margin-top:64px">De mi cuenta</h2>
+<p class="lead">Videos de @capyconomia, hechos con el método del curso. Son en 2D porque así los pido: pueden ser en 3D o en cualquiera de los estilos de los ejemplos de arriba.</p>
+<div class="rail">
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Empresas más valiosas"><video preload="none" playsinline poster="media/empresas.jpg" src="media/empresas.mp4"></video><span class="pl">▶</span></div><figcaption>Empresas más valiosas<span>De cada provincia</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Cuánto cuesta un Mostaza"><video preload="none" playsinline poster="media/mostaza.jpg" src="media/mostaza.mp4"></video><span class="pl">▶</span></div><figcaption>Cuánto cuesta un Mostaza<span>Cuánto te queda</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir ¿Quién insulta más?"><video preload="none" playsinline poster="media/insultos.jpg" src="media/insultos.mp4"></video><span class="pl">▶</span></div><figcaption>¿Quién insulta más?<span>De Twitter a X</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Cuánto cuesta una YPF"><video preload="none" playsinline poster="media/ypf.jpg" src="media/ypf.mp4"></video><span class="pl">▶</span></div><figcaption>Cuánto cuesta una YPF<span>Poner una estación</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Fortuna de un multimillonario"><video preload="none" playsinline poster="media/fortuna.jpg" src="media/fortuna.mp4"></video><span class="pl">▶</span></div><figcaption>Fortuna de un multimillonario<span>Según Bloomberg</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Millones de dólares"><video preload="none" playsinline poster="media/millones.jpg" src="media/millones.mp4"></video><span class="pl">▶</span></div><figcaption>Millones de dólares<span>Cuánto es en realidad</span></figcaption></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Congreso animado"><video preload="none" playsinline poster="media/congreso.jpg" src="media/congreso.mp4"></video><span class="pl">▶</span></div><figcaption>Congreso animado<span>Datos con humor</span></figcaption></figure>
+</div>
+</div></section>
+<section class="who"><div class="wrap">
+<img src="media/capi-avatar.jpg" alt="Capibara de traje sonriendo">
+<div><h2>Te la explica un capibara de traje</h2>
+<p>Soy Capyconomia. Explico economía y datos de Argentina con animaciones cortas, y te enseño cómo hago mis videos.</p>
+<p>Este curso es ese paso a paso: lo que uso, en qué orden y los archivos para que lo repitas con tus propios temas.</p>
+<a class="btn" href="https://www.instagram.com/capyconomia/" target="_blank" rel="noopener">Seguime en Instagram</a></div>
+</div></section>
+<section id="incluye"><div class="wrap">
+<h2>Qué incluye</h2>
+<div class="grid3">
+<div class="card"><h3>Documento del curso</h3><p>La guía completa para aprender el método, para leer a tu ritmo.</p></div>
+<div class="card"><h3>Archivos para usar</h3><p>El material que necesitás para empezar a armar tus videos.</p></div>
+<div class="card"><h3>Descarga inmediata</h3><p>Apenas pagás se abre la página con todo para bajar.</p></div>
+</div>
+<h2 style="margin-top:56px">Cómo funciona</h2>
+<div class="steps">
+<div class="step"><div><h3>Pagás</h3><p>Con Mercado Pago, tarjeta o saldo en cuenta.</p></div></div>
+<div class="step"><div><h3>Descargás</h3><p>Se abre la página con el documento y los archivos.</p></div></div>
+<div class="step"><div><h3>Hacés tus videos</h3><p>Seguís el documento y publicás tus animaciones.</p></div></div>
+</div></div></section>
+
+<section class="buy" id="comprar"><div class="wrap"><div class="buybox">
+<h2>Curso de animaciones con IA</h2>
+<div class="price" style="justify-content:center"><s>$35.000</s><b>$29.999</b></div>
+<p class="small">Pago único. Es tuyo para siempre.</p>
+<ul><li>Documento del curso</li><li>Archivos para usar</li><li>Descarga inmediata después de pagar</li><li>Ayuda por WhatsApp si te trabás con la compra</li></ul>
+<a class="btn" href="#" data-buy style="width:100%">Pagar $29.999</a><details class="rec" style="text-align:left"><summary>¿Ya pagaste y no se abrió la descarga? Recuperala acá</summary><div class="row"><input inputmode="numeric" autocomplete="off" placeholder="Número de operación de Mercado Pago" aria-label="Número de operación"><button class="btn" type="button" data-rec>Ir a mi descarga</button></div><span class="msg" hidden></span><span class="small">Lo encontrás en el comprobante de Mercado Pago o en el mail de confirmación.</span></details>
+<div class="pay"><span>Mercado Pago</span><span>Tarjeta de crédito</span><span>Tarjeta de débito</span></div>
+<p class="small">¿Dudas o problemas para pagar? <a href="#" data-wa>Escribime por WhatsApp</a>.</p>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>¿No querés hacerlo vos? Te hago tus reels</h2>
+<p class="lead">Me contás qué vendés o qué querés explicar y te entrego el reel animado terminado, con voz, música y subtítulos.</p>
+<div class="reels">
+<div class="card"><h3>1 reel</h3><b>$15.000</b><p>Ideal para probar.</p><div class="acts"><a class="btn" href="#" data-wa-msg="Quiero comprar 1 reel">Pedir por WhatsApp</a><a class="btn ghost" href="mailto:capyconomia@gmail.com?subject=Quiero%201%20reel">Pedir por mail</a></div></div>
+<div class="card top"><h3>Pack de 3</h3><b>$35.000</b><p>Salís a $11.667 cada uno.</p><div class="acts"><a class="btn" href="#" data-wa-msg="Quiero comprar 3 reels (pack)">Pedir por WhatsApp</a><a class="btn ghost" href="mailto:capyconomia@gmail.com?subject=Quiero%20el%20pack%20de%203%20reels">Pedir por mail</a></div></div>
+<div class="card"><h3>8 reels al mes</h3><b>$90.000</b><p>Contenido constante para tu cuenta.</p><div class="acts"><a class="btn" href="#" data-wa-msg="Quiero comprar 8 reels al mes">Pedir por WhatsApp</a><a class="btn ghost" href="mailto:capyconomia@gmail.com?subject=Quiero%208%20reels%20al%20mes">Pedir por mail</a></div></div>
+</div></div></section>
+
+<section id="preguntas"><div class="wrap" style="max-width:760px">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cómo pago?</summary><p>Con Mercado Pago: tarjeta de crédito, débito o dinero en tu cuenta. El precio está en pesos argentinos.</p></details>
+<details><summary>¿Cómo recibo el curso?</summary><p>Cuando se acredita el pago, se abre la página de descarga con el documento y los archivos. Guardá esa dirección para volver a bajarlos.</p></details>
+<details><summary>¿Tuve un problema con el pago o la descarga?</summary><p>Escribime por WhatsApp o a capyconomia@gmail.com con tu comprobante y lo resolvemos.</p></details>
+<details><summary>¿Puedo pedirte reels para mi negocio?</summary><p>Sí. Elegí 1 reel, el pack de 3 o 8 al mes, y escribime a capyconomia@gmail.com.</p></details>
+</div></section>
+
+<section id="gracias"><div class="wrap" style="max-width:640px;text-align:center">
+<h2>¡Gracias por tu compra!</h2>
+<p class="lead" style="margin:0 auto 24px">Acá están tus descargas. Guardá esta dirección para volver a bajarlas.</p>
+<p><a class="btn" href="#" data-dl="pdf">Descargar el documento del curso</a></p>
+<p><a class="btn ghost" href="#" data-dl="zip">Descargar los archivos</a></p>
+<p class="small">¿No se abre alguna descarga? <a href="#" data-wa>Escribime por WhatsApp</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<h3>Capi te informa</h3>
+<div class="row"><a href="https://www.instagram.com/capyconomia/" target="_blank" rel="noopener">Instagram @capyconomia</a><a href="#" data-wa>WhatsApp</a><a href="mailto:capyconomia@gmail.com">capyconomia@gmail.com</a></div>
+<p class="small">Producto digital de descarga inmediata.</p>
+</div></footer>
+<script>
+var CONFIG={pay:"/api/pagar",pdf:"",zip:"",wa:"5493525441196"};
+function wa(t){window.open("https://wa.me/"+CONFIG.wa+"?text="+encodeURIComponent(t),"_blank")}
+document.querySelectorAll("[data-buy]").forEach(function(a){a.addEventListener("click",function(e){if(a.getAttribute("href")==="#comprar")return;e.preventDefault();if(CONFIG.pay){location.href=CONFIG.pay}else{wa("Hola, quiero comprar el curso de animaciones con IA")}})});
+document.querySelectorAll("[data-wa]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();wa("Tengo una consulta y/o necesito ayuda para realizar la compra")})});
+document.querySelectorAll("[data-dl]").forEach(function(a){a.addEventListener("click",function(e){var u=CONFIG[a.dataset.dl];e.preventDefault();if(u){location.href=u}else{wa("Hola, pagué el curso y necesito la descarga")}})});
+document.querySelectorAll("[data-wa-msg]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();wa(a.dataset.waMsg)})});
+document.querySelectorAll("[data-rec]").forEach(function(b){function go(){var box=b.closest(".rec"),i=box.querySelector("input"),m=box.querySelector(".msg"),n=i.value.replace(/\D/g,"");if(n.length<6){m.hidden=false;m.textContent="Ingresá el número de operación (solo números).";return}location.href=location.pathname+"?payment_id="+n}b.addEventListener("click",go);b.closest(".rec").querySelector("input").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();go()}})});
+var cur=null;
+document.querySelectorAll(".vbox").forEach(function(b){var v=b.querySelector("video");b.addEventListener("click",function(){if(cur&&cur!==v){cur.pause()}if(v.paused){v.play();cur=v}else{v.pause()}});v.addEventListener("play",function(){b.classList.add("on")});v.addEventListener("pause",function(){b.classList.remove("on")});v.addEventListener("ended",function(){b.classList.remove("on");v.currentTime=0})});
+function route(){var q=new URLSearchParams(location.search),id=q.get("payment_id");document.body.classList.toggle("thanks",location.hash==="#gracias"||!!id)}
+(function(){var q=new URLSearchParams(location.search),id=q.get("payment_id"),st=q.get("status")||q.get("collection_status");if(!id)return;var t=document.querySelector("#gracias .lead");if(st&&st!=="approved"){document.querySelector("#gracias h2").textContent="Tu pago todavía no está acreditado";t.textContent="Cuando se acredite, volvé a abrir esta página. Si ya pagaste, escribime por WhatsApp con tu comprobante.";return}
+t.textContent="Verificando tu pago…";fetch("/api/descarga?payment_id="+encodeURIComponent(id)).then(function(r){return r.json()}).then(function(d){if(d.pdf){CONFIG.pdf=d.pdf;CONFIG.zip=d.zip;t.textContent="Acá están tus descargas. Guardá esta dirección para volver a bajarlas."}else{t.textContent="No pudimos verificar el pago. Escribime por WhatsApp con tu comprobante."}}).catch(function(){t.textContent="No pudimos verificar el pago. Escribime por WhatsApp con tu comprobante."})})();
+addEventListener("hashchange",route);route();
+</script>
+<script>
+(function(){
+var still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&!still){v.play().catch(function(){})}else{v.pause()}})},{threshold:.25});
+document.querySelectorAll(".tile").forEach(function(v){v.muted=true;io.observe(v)});
+var list=["verduleria", "carrera", "pantalla-tactil", "novio", "vengadores", "casa", "mesa", "roblox"],i=0,p=document.getElementById("demo"),s=document.getElementById("sound");
+p.muted=true;io.observe(p);
+p.addEventListener("ended",function(){i=(i+1)%list.length;p.poster="media/"+list[i]+".jpg";p.src="media/"+list[i]+".mp4";p.play().catch(function(){})});
+function label(){s.textContent=p.muted?"🔇 Activar sonido":"🔊 Silenciar"}
+s.addEventListener("click",function(){p.muted=!p.muted;if(!p.muted){document.querySelectorAll(".vbox video").forEach(function(v){v.pause()})}p.play().catch(function(){});label()});
+document.querySelectorAll(".vbox video").forEach(function(v){v.addEventListener("play",function(){p.muted=true;label()})});
+})();
+</script>
+</body></html>
