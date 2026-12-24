@@ -42,9 +42,8 @@ nav .btn{color:#fff;padding:11px 22px;font-size:15px}
 .phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:34px;display:block}
 .sound{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);white-space:nowrap;background:var(--card);color:var(--ink);border:0;border-radius:999px;padding:10px 20px;font:600 15px Inter,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .pill{position:absolute;top:58px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:999px;padding:9px 20px;font-weight:600;white-space:nowrap;font-size:15px}.pill i{font-style:normal;color:var(--pale)}
-.bubble{position:absolute;left:-6px;bottom:44px;text-align:left}
-.bubble div{background:var(--card);border-radius:18px;padding:10px 18px;box-shadow:0 10px 30px rgba(20,26,51,.18);font-size:14px;color:var(--mut);line-height:1.35}.bubble div b{display:block;color:var(--ink);font-size:17px}
-.bubble img{width:112px;height:112px;border-radius:50%;display:block;margin:10px 0 0 18px;border:5px solid #fff;box-shadow:0 10px 24px rgba(20,26,51,.25)}
+.char{position:absolute;bottom:0;height:340px;width:auto;filter:drop-shadow(0 12px 16px rgba(20,26,51,.28));pointer-events:none}.capy{right:calc(50% + 100px)}.senala{left:calc(50% + 108px)}
+.bubble{position:absolute;right:calc(50% + 138px);bottom:352px;background:var(--card);border-radius:16px;padding:7px 14px;box-shadow:0 10px 30px rgba(20,26,51,.18);font-size:13px;color:var(--mut);line-height:1.3;text-align:center}.bubble b{display:block;color:var(--ink);font-size:16px}
 .stats{padding:0}.stats .wrap{display:flex;gap:16px 56px;justify-content:center;flex-wrap:wrap;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;max-width:1000px}
 .stats b{display:block;font-size:32px;letter-spacing:-.02em}.stats span{color:var(--mut);font-size:15px}
 .lead{color:var(--mut);max-width:42em;font-size:19px}
@@ -75,8 +74,9 @@ details{border-bottom:1px solid var(--line);padding:16px 0}summary{font-weight:6
 .rec{margin-top:10px;border:0;padding:0;color:var(--mut)}.rec summary{font-weight:500;font-size:15px;text-decoration:underline}.rec .row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.rec input{flex:1;min-width:190px;padding:12px 16px;border:1px solid var(--line);border-radius:999px;font:inherit;background:var(--card)}.rec .btn{padding:12px 20px;font-size:15px}.rec .msg{display:block;margin-top:8px;color:#b3261e;font-size:14px}.rec .small{display:block;margin-top:8px}
 footer{border-top:1px solid var(--line);padding:40px 0 48px;text-align:center}footer .row{display:flex;gap:10px 24px;justify-content:center;flex-wrap:wrap;margin:14px 0}
 #gracias{display:none}.thanks main>section:not(#gracias),.thanks .stats,.thanks .hero{display:none}.thanks #gracias{display:block}
+@media(max-width:1100px) and (min-width:941px){.char{height:300px}.capy{right:calc(50% + 108px)}.senala{left:calc(50% + 104px)}.bubble{bottom:312px}}
 @media(max-width:940px){.hero .wrap,.who .wrap{grid-template-columns:1fr}.grid{grid-template-columns:repeat(3,1fr)}nav .lk{display:none}nav{gap:18px}.stage{max-width:560px;width:100%;margin:0 auto}}
-@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}.grid3,.reels{grid-template-columns:1fr}section{padding:50px 0}nav{padding-left:18px}nav .brand{font-size:16px}nav .btn{padding:10px 14px;font-size:14px}.stage{height:560px}.phone{width:238px;bottom:14px}.c2{margin-top:-120px}.pill{top:4px}.bubble{left:-4px;bottom:20px}.bubble>div{display:none}.bubble img{width:78px;height:78px;margin:0}.buybox{padding:26px 20px}.who .wrap{margin:0 12px;padding:32px 22px}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}.grid3,.reels{grid-template-columns:1fr}section{padding:50px 0}nav{padding-left:18px}nav .brand{font-size:16px}nav .btn{padding:10px 14px;font-size:14px}.stage{height:560px}.phone{width:238px;bottom:14px}.c2{margin-top:-120px}.pill{top:4px}.bubble{display:none}.char{height:236px}.capy{right:calc(50% + 78px)}.senala{left:calc(50% + 74px)}.buybox{padding:26px 20px}.who .wrap{margin:0 12px;padding:32px 22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
 <body>
@@ -100,7 +100,9 @@ footer{border-top:1px solid var(--line);padding:40px 0 48px;text-align:center}fo
 <div class="cols" aria-hidden="true"><div class="col c1"><video class="tile" muted loop playsinline preload="none" poster="media/vengadores.jpg" src="media/vengadores.mp4"></video><video class="tile" muted loop playsinline preload="none" poster="media/mesa.jpg" src="media/mesa.mp4"></video></div><div class="col c2"><video class="tile" muted loop playsinline preload="none" poster="media/casa.jpg" src="media/casa.mp4"></video><video class="tile" muted loop playsinline preload="none" poster="media/porcentaje.jpg" src="media/porcentaje.mp4"></video></div><div class="col c3"><video class="tile" muted loop playsinline preload="none" poster="media/verduleria.jpg" src="media/verduleria.mp4"></video><video class="tile" muted loop playsinline preload="none" poster="media/novio.jpg" src="media/novio.mp4"></video></div></div>
 <span class="pill"><i>Muchos estilos</i> para probar</span>
 <div class="phone"><video id="demo" muted playsinline preload="none" poster="media/verduleria.jpg" src="media/verduleria.mp4" aria-label="Videos de ejemplo"></video><button class="sound" id="sound" type="button">🔇 Activar sonido</button></div>
-<div class="bubble"><div>Mirá, este es<b>Capi, en @capyconomia</b></div><img src="media/capyconomia-avatar.jpg" alt="Capi, el capibara de traje"></div>
+<div class="bubble"><b>Capi</b>@capyconomia</div>
+<img class="char capy" src="media/capy-cuerpo.webp" width="378" height="868" alt="Capi, el capibara de traje, saludando">
+<img class="char senala" src="media/senala-celu.webp" width="421" height="868" alt="Personaje animado de saco verde señalando el celular">
 </div>
 </div></section>
 <div class="stats"><div class="wrap">
